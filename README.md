@@ -10,6 +10,14 @@
 
 A one-page resume with a photo for fresh MBA and PGDM graduates in product management. Name and a small square photo sit at the top, followed by a plain education table with CAT percentile and CGPA, then summer internships and live projects on a thin vertical timeline, each project told as problem, bet and result. Positions of responsibility and academic achievements close the page. Charcoal text with one emerald-blue accent.
 
+## Who this is for
+
+A one-page resume with a photo for fresh MBA and PGDM graduates in product management.
+
+## Keywords
+
+Sprint resume template, Sprint resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
