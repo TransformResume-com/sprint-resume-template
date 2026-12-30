@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/sprint-resume-template?ref=github)
 
-![Sprint Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a290c3-1f61-742f-873f-5e830d3f2e6f/1797747802947.webp)
+![Sprint Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a290c3-1f61-742f-873f-5e830d3f2e6f/1798613003092.webp)
 
 [Download the sample PDF](sprint-resume-template.pdf)
 
